@@ -10,7 +10,7 @@ permalink: /science/
 
 ### Language-based Human-AI Interaction and AI Literacy
 
-The lab investigates how humans form social and psychological relationships with language-based AI like ChatGPT and Claude, and what these relationships reveal about cognition, personality, and the risks of human-AI interaction. A second line of work focuses on AI literacy: what people need to understand about how large language models work in order to use them effectively, if they decide to use them at all. Dan's free online course, [AI for Everyone: Critical AI Literacy](https://explore.acadiau.ca/product?catalog=AI-Literacy), has enrolled more than 7,000 people from 61 countries. The course also serves as a platform for research on what people know about AI and how they feel about using it.
+The lab investigates how humans form social and psychological relationships with language-based AI like ChatGPT and Claude, and what these relationships reveal about cognition, personality, and the risks of human-AI interaction. A second line of work focuses on AI literacy: what people need to understand about how large language models work in order to use them effectively, if they decide to use them at all. Dan's free online course, [AI for Everyone: Critical AI Literacy](https://explore.acadiau.ca/product?catalog=AI-Literacy), has enrolled more than 10,000 people from 61 countries. The course also serves as a platform for research on what people know about AI and how they feel about using it.
 
 ### Sensorimotor Control and Learning in Language
 

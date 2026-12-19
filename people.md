@@ -14,6 +14,7 @@ permalink: /people/
   </div>
   <div>
     <p><strong>Dan Lametti</strong> is a Professor of Cognitive Psychology at Acadia University and Honorary Associate Professor of Experimental Psychology at University College London. He trained in physics at Bishop’s before completing his PhD in Experimental Psychology at McGill. He then held a British Academy Postdoctoral Fellowship at the University of Oxford and a Junior Research Fellowship at Corpus Christi College, Oxford where he studied the neurobiology of language. His research spans the psychology and neuroscience of language, speech, and human-AI interaction.</p>
+    <p><a href="/assets/lametti-cv.pdf">CV</a> | <a href="{{ site.google_scholar }}">Google Scholar</a></p>
   </div>
 </div>
 
